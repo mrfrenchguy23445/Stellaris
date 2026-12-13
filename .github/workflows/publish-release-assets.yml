@@ -20,7 +20,7 @@ jobs:
       - uses: gradle/actions/setup-gradle@v6
         with:
           gradle-version: '9.2.1'
-      - run: gradle --no-daemon clean build
+      - run: gradle --no-daemon --no-configuration-cache clean build
       - name: Attach plugin jar
         env:
           GH_TOKEN: ${{ github.token }}
