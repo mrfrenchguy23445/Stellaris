@@ -1,0 +1,24 @@
+'documentation':
+  - changed-files:
+      - any-glob-to-any-file: '**/*.md'
+'ci':
+  - changed-files:
+      - any-glob-to-any-file: '.github/**'
+'dependencies':
+  - changed-files:
+      - any-glob-to-any-file: '**/pom.xml'
+      - any-glob-to-any-file: '**/build.gradle*'
+      - any-glob-to-any-file: '**/Cargo.toml'
+      - any-glob-to-any-file: '**/package*.json'
+      - any-glob-to-any-file: '**/pubspec.yaml'
+'web':
+  - changed-files:
+      - any-glob-to-any-file: '**/*.html'
+      - any-glob-to-any-file: '**/*.css'
+      - any-glob-to-any-file: '**/*.js'
+'java':
+  - changed-files:
+      - any-glob-to-any-file: '**/*.java'
+' rust':
+  - changed-files:
+      - any-glob-to-any-file: '**/*.rs'
