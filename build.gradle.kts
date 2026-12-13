@@ -14,7 +14,7 @@ repositories {
 }
 
 dependencies {
-    compileOnly("io.papermc.paper:paper-api:26.3.build.200-stable")
+    compileOnly("io.papermc.paper:paper-api:26.3.build.273-stable")
     compileOnly("it.unimi.dsi:fastutil:8.5.19")
     compileOnly("com.github.retrooper:packetevents-spigot:2.14.0") {
         exclude(group = "org.spigotmc", module = "spigot-api")
