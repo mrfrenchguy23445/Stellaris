@@ -27,7 +27,7 @@ jobs:
         with:
           gradle-version: '9.2.1'
       - name: Build plugin
-        run: gradle --no-daemon clean build
+        run: gradle --no-daemon --no-configuration-cache clean build
       - name: Upload plugin jar
         uses: actions/upload-artifact@v4
         with:
