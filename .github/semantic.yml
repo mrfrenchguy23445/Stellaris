@@ -1,0 +1,2 @@
+# Pull request titles must follow Conventional Commits.
+# Examples: feat: add player stats | fix(api): handle null response
