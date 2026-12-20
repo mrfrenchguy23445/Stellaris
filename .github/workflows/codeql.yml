@@ -34,10 +34,10 @@ jobs:
         with:
           gradle-version: '9.2.1'
       - name: Initialize CodeQL
-        uses: github/codeql-action/init@v3
+        uses: github/codeql-action/init@v4
         with:
           languages: java-kotlin
       - name: Build for CodeQL
         run: gradle --no-daemon --no-configuration-cache clean build
       - name: Perform CodeQL analysis
-        uses: github/codeql-action/analyze@v3
+        uses: github/codeql-action/analyze@v4
